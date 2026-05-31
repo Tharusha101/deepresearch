@@ -1,0 +1,5 @@
+openai>=1.30
+requests>=2.31
+beautifulsoup4>=4.12
+rich>=13.0
+ddgs>=9.0
